@@ -1,0 +1,26 @@
+<section class="hero-section">
+  <div class="hero-content">
+    <h1>Welcome to MEANitu</h1>
+    <p>Angular powered modern homepage</p>
+    <button routerLink="/about" class="btn-primary">Learn More</button>
+  </div>
+</section>
+<div class="carousel">
+  <div class="track">
+    <div class="slide" *ngFor="let s of slide">
+      {{ s }}
+    </div>
+  </div>
+</div>
+<section class="hero">
+  <div class="hero-slider">
+    <div class="slide" *ngFor="let slide of slides">
+      <img [src]="slide.image" alt="{{slide.title}}">
+      <div class="overlay">
+        <h1>{{slide.title}}</h1>
+        <p>{{slide.subtitle}}</p>
+        <button routerLink="/products">{{slide.ctaText}}</button>
+      </div>
+    </div>
+  </div>
+</section>

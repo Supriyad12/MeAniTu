@@ -1,0 +1,9 @@
+<section class="categories">
+  <h2>Browse by Category</h2>
+  <div class="grid">
+    <div class="card" *ngFor="let cat of categories">
+      <img [src]="cat.image" alt="{{cat.name}}">
+      <h3>{{cat.name}}</h3>
+    </div>
+  </div>
+</section>
